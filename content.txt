@@ -1,0 +1,403 @@
+name: Merzouga Sahara Guide
+tagline: A practical guide to Merzouga, the Erg Chebbi dunes and the roads that lead there.
+origin: https://marrakechdesertexperiences.github.io
+base:
+theme: dusk
+fonts: family=Karla:wght@400;700&family=Marcellus
+icon: #221c3a #f3c78a #e8792b
+date: 2026-12-27
+searchhint: camel, camp, Fes...
+indexnow: 7c1f4e9ab2d84356a0e3b9c85d17f260
+othermaps: https://marrakechdesertexperiences.github.io/marrakech-day-trips/sitemap.xml https://marrakechdesertexperiences.github.io/sahara-travel-tips/sitemap.xml
+
+=====
+type: home
+slug: home
+title: Merzouga Sahara Guide: Dunes, Camps and Desert Routes
+desc: Plan a trip to Merzouga and the Erg Chebbi dunes: routes from Marrakech and Fes, camel treks, desert camps, real driving times and current prices.
+kw: Merzouga guide, Sahara Morocco, Erg Chebbi dunes, Merzouga desert tour, Marrakech to Merzouga
+h1: Merzouga, and how to get there well
+lead: The tall dunes of Erg Chebbi sit about 560 km from Marrakech. These guides cover the road, the camel ride, the camp and the choices that make the distance worth it.
+img: hero-camels-dunes | Golden Sahara sand dunes lit by low sun | Merzouga Sahara dunes at golden hour
+
+## Start with the distance
+
+Most disappointment in the Moroccan desert comes from the map. Merzouga is nine to ten hours of driving from Marrakech, over the High Atlas and across the southern valleys. Nobody should try it as an overnight trip. Three days is the shortest version that leaves time for the dunes, and the road is good enough to be part of the holiday.
+
+If you have those three days, the classic plan is the {T:3-days-marrakech-merzouga-private|3-day private trip from Marrakech to Merzouga}, with one night in the Dadès Valley and one in the dunes. If you only have two, read the comparison with Zagora first.
+
+!cards
+
+## What a trip costs in 2026
+
+Prices below are the starting rates per person published by Marrakech Desert Experiences, the operator behind this guide. Private rates fall as the group grows, so the lowest figure applies to large groups.
+
+| Trip | Shared, from | Private, from |
+| 2 days, Marrakech to Zagora | €65 | €95 |
+| 3 days, Marrakech to Merzouga | {T:3-days-shared-marrakech-merzouga|€89 per person} | €185 |
+| 3 days, Marrakech to Fes | €165 | €215 |
+| 4 days, Marrakech to Merzouga | not offered | €265 |
+
+See {M:desert-tours.php|all desert tours and departure cities} for the full list, including Agadir and Casablanca.
+
+Q: How many days do you need for Merzouga?
+A: Three days and two nights from Marrakech is the minimum. Four days gives you shorter drives and more time in the valleys.
+
+Q: Is Merzouga the real Sahara?
+A: Yes. Erg Chebbi is a field of wind-blown sand on the edge of the Sahara, close to the Algerian border, with dunes that rise to roughly 150 metres.
+
+Q: Can you reach Merzouga from Fes?
+A: Yes. The drive south from Fes takes about the same time as one long day on the road, which is why many travellers go one way from Marrakech to Fes through the desert.
+
+=====
+type: blog
+slug: guides
+title: Merzouga and Sahara Travel Guides | All Articles
+desc: Every Merzouga guide in one place: the 3-day itinerary, Merzouga or Zagora, camel treks, desert camps, Marrakech to Fes and things to do in the village.
+kw: Merzouga travel blog, Sahara guides, desert itinerary, Erg Chebbi tips
+h1: All the guides
+lead: Six articles that answer the questions travellers ask before they book a night in the dunes.
+img: camel-caravan-sahara | Long shadows of a camel caravan on the sand | Camel caravan shadows in the Sahara
+
+!search
+
+!cards
+
+## Where to begin
+
+New to the region? Read the 3-day itinerary first, then the comparison of Merzouga and Zagora. If your flight home leaves from Fes, go straight to the one-way crossing. Readers who already know their dates can check {M:desert-tours.php#private|private Sahara tours} or {M:desert-tours.php#shared|shared departures}, and anything unusual is easier to settle by {M:contact.php|asking the team directly}.
+
+Q: How often are these guides updated?
+A: Prices and driving times were last checked in December 2026. The dunes change more slowly than the prices.
+
+Q: Are the prices per person?
+A: Yes. All prices quoted here are per person, and private rates depend on the number of travellers.
+
+=====
+type: about
+slug: about
+title: About the Merzouga Sahara Guide and Who Writes It
+desc: Who publishes the Merzouga Sahara Guide, where the prices and driving times come from, and how the guide relates to Marrakech Desert Experiences.
+kw: about Merzouga guide, Marrakech Desert Experiences, local desert operator
+h1: About this guide
+lead: This site is published by Marrakech Desert Experiences, a small team from Marrakech and the south of Morocco that drives these roads.
+img: men-with-camels | Two resting camels and their handler beside a dune | Camel handler resting near the dunes
+
+## Who is behind it
+
+{M:about.php|Marrakech Desert Experiences} plans and runs desert tours from Marrakech, Fes, Casablanca and Agadir. Most of the team was born between the Atlas and the Sahara. We say this clearly because it matters: when a guide links to a tour, that tour is ours and we earn money if you book it.
+
+## How we write
+
+- Driving times are normal times with short stops, not record attempts.
+- Prices are the published starting rates, checked in December 2026.
+- When a cheaper or shorter option suits you better, the guide says so.
+
+## Where to check details
+
+Tour pages hold the final word on what is included. Start with {M:desert-tours.php|the desert tour list}, or with {M:day-trips.php|day trips from Marrakech} if the Sahara is too far for this visit.
+
+Q: Is this an independent review site?
+A: No. It is written by a tour operator, and we would rather tell you that up front.
+
+Q: Can I suggest a correction?
+A: Please do. Use the contact page and tell us which article and what changed.
+
+=====
+type: contact
+slug: contact
+title: Contact the Merzouga Sahara Guide Team in Marrakech
+desc: Ask a question about Merzouga, desert camps or driving times. Write on WhatsApp, call +212 601-666821 or send an email to the team in Marrakech.
+kw: contact Merzouga tour, WhatsApp desert tour Marrakech, Merzouga questions
+h1: Ask us about the desert
+lead: Tell us your dates, how many you are and where your trip starts. That is enough for a useful answer.
+img: desert-group | Travellers and guides standing with camels in front of the dunes | Travellers meeting guides at the dunes
+
+!form
+
+The form opens WhatsApp with your message ready to send. Nothing is stored on this site.
+
+- WhatsApp and phone: +212 601-666821
+- Email: contact@marrakechdesertexperiences.com
+- Languages: English, French and Arabic
+
+## Ready to book instead?
+
+Use the {M:contact.php|booking page of Marrakech Desert Experiences}. The two trips people ask about most are the {T:3-days-marrakech-merzouga-private|private 3-day Merzouga tour} and the {T:2-days-shared-marrakech-zagora|shared 2-day Zagora tour}.
+
+Q: What should I include in my message?
+A: Your travel dates, the number of travellers, your start and end city, and whether you prefer a private or a shared trip.
+
+Q: Can you pick me up at my riad?
+A: Yes, as close as the car can get. Some streets in the medina are too narrow, so a nearby meeting point may be arranged.
+
+=====
+type: post
+slug: marrakech-to-merzouga-3-day-itinerary
+tag: Itinerary
+title: Marrakech to Merzouga: a 3-Day Itinerary, Hour by Hour
+desc: A realistic 3-day Marrakech to Merzouga itinerary with driving times, stops at Aït Ben Haddou, Dadès and Todra, and what the last long day feels like.
+kw: Marrakech to Merzouga 3 days, Merzouga itinerary, Marrakech desert tour 3 days, Dadès Valley, Todra Gorge
+h1: Marrakech to Merzouga in 3 days: what each day looks like
+lead: Two nights, one mountain range and about 1,100 km of road. Here is where the time goes, and which day will test your patience.
+img: desert-camp-sunset | Path leading to desert camp tents at sunset | Marrakech to Merzouga desert camp at sunset
+
+## Day 1: over the Atlas to the Dadès Valley
+
+You leave Marrakech around 8:00 and climb to the Tizi n'Tichka pass at 2,260 metres. The road is paved and wide by mountain standards, but it bends for a long time. Anyone who gets carsick should sit in front.
+
+By late morning you reach Aït Ben Haddou, a fortified village of red earth and a UNESCO World Heritage Site. An hour is enough to cross the river and climb to the granary at the top. The afternoon runs through Ouarzazate and the Valley of Roses to the Dadès Gorges, where you sleep in a hotel.
+
+## Day 2: Todra Gorge and the first dunes
+
+The morning is short and pretty. In the Todra Gorge the walls stand close together and a cold stream runs along the floor. After Tinejdad and Erfoud the land goes flat and black, and then the orange line of Erg Chebbi appears.
+
+You meet the camels in the late afternoon, ride into the sand for sunset and sleep in a camp. This is the evening you came for. The {T:3-days-marrakech-merzouga-private|private version of this route} includes the camel ride, the hotel night, the camp, two dinners and two breakfasts.
+
+## Day 3: sunrise, then the long road home
+
+Wake before the sun; the light changes within minutes. After breakfast comes the honest part: a full day in the car through Alnif, N'Kob, Agdz and Ouarzazate, back in Marrakech in the evening. Bring a podcast and do not plan a dinner reservation.
+
+## When to choose a different plan
+
+- **You are going to Fes anyway.** Skip the drive back and take the {T:3-days-marrakech-to-fes-private|one-way trip from Marrakech to Fes}.
+- **You dislike long days.** Add a fourth day and split the return.
+- **You are watching the budget.** The {T:3-days-shared-marrakech-merzouga|shared 3-day group trip} follows the same route from €89.
+
+Q: How long is the drive from Marrakech to Merzouga?
+A: About 560 km and nine to ten hours of driving, normally split over two days with stops.
+
+Q: Are lunches included?
+A: No. Breakfasts and dinners are included, while lunches, drinks and tips are extra. Carry some cash for the road.
+
+Q: Is three days too rushed?
+A: It is full but not frantic. Days one and two have good stops. Day three is mostly driving.
+
+=====
+type: post
+slug: merzouga-or-zagora
+tag: Comparison
+title: Merzouga or Zagora? Which Desert to Choose from Marrakech
+desc: Merzouga has the high dunes, Zagora is closer and cheaper. Compare distance, landscape, minimum days and prices before you pick a desert tour.
+kw: Merzouga or Zagora, Zagora desert tour, Merzouga vs Zagora, best desert Morocco
+h1: Merzouga or Zagora: which desert suits your trip?
+lead: Short answer: choose Merzouga if you have three days, Zagora if you have two. The long answer depends on what you picture when you think of the Sahara.
+img: caravan-shadows-dunes | Shadows of four camels crossing a tall orange dune | Merzouga or Zagora camel shadows on a dune
+
+## The two deserts side by side
+
+| | Merzouga (Erg Chebbi) | Zagora |
+| Distance from Marrakech | About 560 km | About 360 km |
+| Driving time | 9 to 10 hours | 6 to 7 hours |
+| Shortest sensible trip | 3 days, 2 nights | 2 days, 1 night |
+| Landscape | High golden dunes | Palm groves, low dunes, stony plain |
+| Shared tour from | €89 | €65 |
+| Private tour from | €185 | €95 |
+
+## Choose Merzouga for the dunes
+
+If the picture in your head is a wall of orange sand with a line of camels, that picture is Merzouga. The dunes are tall enough to climb, slide down and get lost behind. You also cross more of the country on the way: the Dadès, the Todra Gorge, the oasis towns. The {T:3-days-shared-marrakech-merzouga|cheapest way to do it is the shared 3-day trip}.
+
+## Choose Zagora for the time you save
+
+Zagora is an oasis town at the end of the Drâa Valley, and the valley is the reason to go. Palm trees follow the river for many kilometres, with mud-brick villages on both banks. The sand near the camps is modest. You still ride a camel, eat by a fire and see a sky without city light. A {T:2-days-shared-marrakech-zagora|shared 2-day Zagora trip} starts at €65, and the {T:2-days-marrakech-zagora-private|private one} at €95.
+
+## A simple way to decide
+
+- Two free days: Zagora.
+- Three free days and this is your first desert: Merzouga.
+- Four free days: do both, driving out through one and back through the other.
+- Travelling with someone who hates cars: neither. Consider the Agafay stone desert, under an hour from Marrakech.
+
+> One warning. Some sellers offer Merzouga in two days. The kilometres make that at least nine hours of driving each way, with almost no time in the sand.
+
+Q: Does Zagora have sand dunes?
+A: Yes, but they are low. The famous high dunes are at Merzouga, and at Erg Chigaga further west, which needs a 4x4.
+
+Q: Is Zagora worth it if I have already seen Merzouga?
+A: It can be, for the Drâa Valley and its palm groves. Do not go for bigger dunes.
+
+Q: Which one is quieter?
+A: Both see visitors all year. Camps set further from the road are quieter in either place.
+
+=====
+type: post
+slug: camel-trek-erg-chebbi
+tag: Dunes
+title: Camel Trekking in Erg Chebbi: What the Ride Is Really Like
+desc: How long the camel ride in Merzouga lasts, how it feels, what to wear, and what to do if you would rather walk or drive to the desert camp.
+kw: camel trek Merzouga, Erg Chebbi camel ride, camel trekking Morocco, Sahara sunset camel ride
+h1: Riding a camel into Erg Chebbi
+lead: Getting on is the strange part. After five minutes the rhythm makes sense, and the sand does the rest.
+img: camels-walking-dunes | Camels walking along a dune ridge under a clear sky | Camel trek in the Erg Chebbi dunes
+
+## How it works
+
+The handlers wait at the edge of the dunes in the late afternoon. Camels kneel so you can climb on, then stand up back legs first. Lean back when that happens and hold the metal handle. The animals walk in a line led by a person on foot, at walking pace.
+
+The ride to camp usually takes somewhere around an hour, depending on where your camp sits and where the group stops for sunset. Another short ride brings you back in the morning. On the {T:3-days-marrakech-merzouga-private|3-day private Merzouga tour} both the sunset and the sunrise ride are included.
+
+## What to wear
+
+- Long, loose trousers. Bare legs rub against the saddle blanket.
+- Closed shoes, or sandals you can take off. Sand is hot in summer and cold in winter.
+- A scarf for wind, and a warm layer that you can reach without unpacking.
+- A small backpack only. The big bag stays in the car.
+
+## If you do not want to ride
+
+Say so before the trip. Many people prefer to walk beside the camels, and most camps can arrange a car transfer. Riding is not a good idea with recent back or hip surgery, or late in a pregnancy; ask a doctor if you are unsure.
+
+## Judging how the animals are treated
+
+Look at the camels before you climb on. A healthy animal is calm, has no open sores under the saddle and is not pulled by a rope through a wound. If something looks wrong, tell your guide and refuse the ride. Handlers notice what guests notice.
+
+## One ride or more?
+
+Travellers with a fourth day often enjoy the dunes more, because there is time for both the ride and a slow morning. The {T:4-days-marrakech-merzouga-private|4-day Merzouga loop} is built that way. If the Sahara does not fit your dates, a {T:agafay-sunset-camel-dinner-private|sunset camel ride in Agafay} gives you the ride without the drive, on stone hills and not on sand.
+
+Q: Do I need riding experience?
+A: No. A handler leads the line on foot the whole way. You only have to hold on when the camel stands up and kneels.
+
+Q: Is there a weight limit?
+A: Limits depend on the animals and the handler. Tell the operator in advance if you weigh more than about 100 kg so a suitable camel can be arranged.
+
+Q: Are they camels or dromedaries?
+A: Dromedaries, with one hump. Everyone in Morocco still calls them camels.
+
+=====
+type: post
+slug: night-in-a-desert-camp
+tag: Camps
+title: A Night in a Merzouga Desert Camp: What to Expect
+desc: Tents, toilets, dinner, cold nights and stars: what a night in a Merzouga desert camp is like, and how standard and luxury camps differ.
+kw: Merzouga desert camp, luxury desert camp Morocco, night in the Sahara, desert camp what to expect
+h1: What a night in a desert camp is like
+lead: Somewhere between camping and a small hotel. Here is the evening from arrival tea to sunrise, and what your money changes.
+img: luxury-desert-camp-merzouga | Large canvas tent with chairs outside at a desert camp | Luxury desert camp near Merzouga
+
+## The evening
+
+You arrive around sunset and somebody brings mint tea. Dinner is usually soup or salad, a tagine and fruit, served in a shared tent. Afterwards the staff light a fire and play drums. When the music stops, walk fifty metres away from the lamps, wait ten minutes and look up.
+
+## Standard or luxury
+
+| | Standard camp | Luxury camp |
+| Bed | Real mattress and blankets | Proper bed, better linen |
+| Bathroom | Often shared | Private, inside the tent |
+| Shower | Not always | Usually hot |
+| Best for | Budget trips, groups of friends | Couples, families, light sleepers |
+
+The {T:3-days-marrakech-merzouga-private|private 3-day tour} includes a luxury camp. On the {T:2-days-shared-marrakech-zagora|shared Zagora trip} the upgrade is €40 per person, and an air-conditioned tent adds €25.
+
+## Temperature is the real surprise
+
+From November to February the night can drop close to freezing, even after a warm afternoon. Camps give you heavy blankets; bring a hat and thick socks. In July and August the opposite happens and the tent stays hot until late. Spring and autumn are the easy seasons.
+
+## Small things that help
+
+- Charge your phone in the car. Power in camp may be limited to certain hours.
+- Keep a torch by the bed for the walk to the bathroom.
+- Shake your shoes before you put them on.
+- Set an alarm for sunrise, about half an hour before the listed time.
+
+## Is it safe?
+
+Camps have staff on site all night and sit within reach of the village. The usual sense applies: do not wander far into the dunes in the dark, because every ridge looks the same. If you want to know exactly which camp you will sleep in, {M:contact.php|ask before you book}. A good operator will tell you.
+
+Q: Are there toilets in the desert camps?
+A: Yes. Standard camps often share toilets between tents, while luxury tents usually have their own.
+
+Q: Is the food suitable for vegetarians?
+A: Vegetable tagine and couscous are easy to prepare. Tell the operator at booking so that the camp knows before it shops.
+
+Q: Is there Wi-Fi or phone signal?
+A: Signal often reaches the edge of the dunes but fades inside. Plan as if you will be offline for one night.
+
+=====
+type: post
+slug: marrakech-to-fes-via-the-sahara
+tag: Route
+title: Marrakech to Fes via the Sahara: the One-Way Desert Route
+desc: Cross Morocco from Marrakech to Fes through Merzouga in 3 or 4 days. The route, driving times, prices and which direction makes more sense.
+kw: Marrakech to Fes desert tour, Marrakech to Fes via Merzouga, Fes to Marrakech desert tour, 3 days Marrakech to Fes
+h1: Marrakech to Fes through the desert
+lead: If both cities are on your list, put the Sahara between them. You see more and never drive the same road twice.
+img: walking-dunes-camel | Traveller with a green headscarf and backpack walking in the dunes | Marrakech to Fes walk through Sahara dunes
+
+## Why one way beats a loop
+
+A return trip to Merzouga spends its whole last day driving back to Marrakech. Going on to Fes uses the same hours to show you a different country: the Ziz Valley with its river of palms, the Middle Atlas, cedar forest near Azrou and the tidy streets of Ifrane.
+
+## The three-day version
+
+- **Day 1.** Marrakech, Tichka pass, Aït Ben Haddou, Dadès Valley.
+- **Day 2.** Todra Gorge, Erfoud, Merzouga, camel ride and camp.
+- **Day 3.** Ziz Valley, Midelt, cedar forest, Fes in the evening.
+
+The {T:3-days-marrakech-to-fes-private|private 3-day crossing} starts at €215 per person for larger groups. The {T:3-days-shared-marrakech-to-fes|shared departure} starts at €165.
+
+## When to take four days
+
+The extra day removes the hurry. You can walk in the gorges, see the villages around the dunes and arrive in Fes before dark. Families and photographers rarely regret it. The private four-day trip starts at €305.
+
+## Which direction?
+
+Both work. From Marrakech, the scenery builds towards the dunes. {T:3-days-fes-to-marrakech-private|From Fes to Marrakech}, you reach the sand on the first evening, which suits people who want the highlight early. Let your flights decide: arrive in one city, leave from the other, and you save a train ride of around seven hours.
+
+## Practical notes
+
+Your luggage travels with you in the car, so there is no need to store it. In winter, snow can slow the road near Ifrane and Midelt; leave a free evening in Fes and avoid booking a flight for the same night.
+
+Q: How far is Merzouga from Fes?
+A: Roughly 470 km, or eight to nine hours with stops, over the Middle Atlas and down the Ziz Valley.
+
+Q: Is the one-way trip more expensive?
+A: Yes, because the car has to drive back. Compare it with the cost of a separate train or transfer between the two cities before you decide.
+
+Q: Can I end in Casablanca instead?
+A: Yes. There are 4-day private routes that connect Marrakech, the Sahara and Casablanca in either direction.
+
+=====
+type: post
+slug: things-to-do-in-merzouga
+tag: Activities
+title: Things to Do in Merzouga Beyond the Camel Ride
+desc: Sandboarding, sunrise walks, Khamlia music, quad biking and a seasonal lake: what to do in Merzouga if you stay longer than one night.
+kw: things to do in Merzouga, Merzouga activities, sandboarding Merzouga, Khamlia, Erg Chebbi sunrise
+h1: What to do in Merzouga with extra time
+lead: Most visitors stay fifteen hours. Give the place a full day and it becomes a village with people in it, not only a photo stop.
+img: dunes-sunset | Dark dunes under an orange and blue sky after sunset | Merzouga dunes after sunset
+
+## Climb a dune at sunrise
+
+It is free and it is the best thing here. Follow a ridge, not the steep face, and carry your shoes. The highest dunes take the better part of an hour to climb, and the sand slides back under each step. The reward is a view across the whole erg and the flat plain that runs to Algeria.
+
+## Slide back down
+
+Most camps keep a few sandboards. Do not expect snow speed. It is slower, sillier and good fun for children. Sandboarding is part of the {T:3-days-marrakech-merzouga-private|3-day private tour}.
+
+## Listen to Gnawa music in Khamlia
+
+A few kilometres south of Merzouga, the village of Khamlia is home to families whose ancestors came from south of the Sahara. Musicians play Gnawa rhythms for visitors over tea. There is normally no ticket; leave a fair contribution or buy a recording.
+
+## Look for water
+
+After wet winters a shallow lake forms near the village and can attract flamingos and other birds. In dry years there is nothing to see, so ask locally before you go.
+
+## Take a quad, or don't
+
+Quad bikes can be hired at extra cost. They are loud and they mark the sand, so many people choose to ride near the edge of the dunes. If a quad is the main thing you want, it is easier and cheaper to do {T:agafay-quad-2h-private|two hours in Agafay} close to Marrakech.
+
+## How to find the extra day
+
+The {T:4-days-marrakech-merzouga-private|4-day private loop} leaves more room around the dunes than the standard three days. Travellers with their own transport can also stay in one of the guesthouses that line the sand at Hassilabied, just north of Merzouga.
+
+Q: Is one night in Merzouga enough?
+A: It is enough for the sunset, the camp and the sunrise. Stay two nights if you want to visit Khamlia or rest from the road.
+
+Q: Can you visit the dunes without a tour?
+A: Yes. The dunes begin at the edge of the village and walking on them is free. Buses connect Merzouga with Marrakech and Fes, though the ride is long.
+
+Q: Is Merzouga good for stargazing?
+A: Very. Pick dates near the new moon and walk away from the camp lights.
